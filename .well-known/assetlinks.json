@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.kingsley2321.twa",
+        "sha256_cert_fingerprints": ["A0:5E:70:8A:BE:DF:8B:19:CA:D6:A5:C7:71:55:2E:B8:96:CF:3D:1D:01:27:A0:44:C4:FB:97:AB:9E:81:D9:FB"]
+      }
+    }]
